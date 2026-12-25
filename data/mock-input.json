@@ -1,0 +1,170 @@
+[
+  {
+    "sku": "SKU-001",
+    "name": "Sample B",
+    "quantity": 9,
+    "reorder_level": 6,
+    "role": "owner"
+  },
+  {
+    "sku": "SKU-002",
+    "name": "Sample B",
+    "quantity": 4,
+    "reorder_level": 10,
+    "role": "owner"
+  },
+  {
+    "sku": "SKU-003",
+    "name": "Sample C",
+    "quantity": 8,
+    "reorder_level": 10,
+    "role": "requester"
+  },
+  {
+    "sku": "SKU-004",
+    "name": "Sample C",
+    "quantity": 9,
+    "reorder_level": 6,
+    "role": "requester"
+  },
+  {
+    "sku": "SKU-005",
+    "name": "Sample A",
+    "quantity": 11,
+    "reorder_level": 10,
+    "role": "agent"
+  },
+  {
+    "sku": "SKU-006",
+    "name": "Sample C",
+    "quantity": 8,
+    "reorder_level": 9,
+    "role": "agent"
+  },
+  {
+    "sku": "SKU-007",
+    "name": "Sample C",
+    "quantity": 1,
+    "reorder_level": 10,
+    "role": "agent"
+  },
+  {
+    "sku": "SKU-008",
+    "name": "Sample B",
+    "quantity": 8,
+    "reorder_level": 9,
+    "role": "owner"
+  },
+  {
+    "sku": "SKU-001",
+    "name": "Sample A",
+    "quantity": 12,
+    "reorder_level": 6,
+    "role": "agent"
+  },
+  {
+    "sku": "SKU-002",
+    "name": "Sample A",
+    "quantity": 10,
+    "reorder_level": 9,
+    "role": "agent"
+  },
+  {
+    "sku": "SKU-003",
+    "name": "Sample A",
+    "quantity": 10,
+    "reorder_level": 4,
+    "role": "agent"
+  },
+  {
+    "sku": "SKU-004",
+    "name": "Sample C",
+    "quantity": 4,
+    "reorder_level": 10,
+    "role": "requester"
+  },
+  {
+    "sku": "SKU-005",
+    "name": "Sample A",
+    "quantity": 5,
+    "reorder_level": 7,
+    "role": "agent"
+  },
+  {
+    "sku": "SKU-006",
+    "name": "Sample B",
+    "quantity": 11,
+    "reorder_level": 6,
+    "role": "requester"
+  },
+  {
+    "sku": "SKU-007",
+    "name": "Sample A",
+    "quantity": 10,
+    "reorder_level": 8,
+    "role": "requester"
+  },
+  {
+    "sku": "SKU-008",
+    "name": "Sample B",
+    "quantity": 12,
+    "reorder_level": 10,
+    "role": "agent"
+  },
+  {
+    "sku": "SKU-001",
+    "name": "Sample A",
+    "quantity": 3,
+    "reorder_level": 9,
+    "role": "requester"
+  },
+  {
+    "sku": "SKU-002",
+    "name": "Sample C",
+    "quantity": 1,
+    "reorder_level": 4,
+    "role": "owner"
+  },
+  {
+    "sku": "SKU-003",
+    "name": "Sample C",
+    "quantity": 11,
+    "reorder_level": 3,
+    "role": "agent"
+  },
+  {
+    "sku": "SKU-004",
+    "name": "Sample B",
+    "quantity": 6,
+    "reorder_level": 7,
+    "role": "owner"
+  },
+  {
+    "sku": "SKU-005",
+    "name": "Sample A",
+    "quantity": 7,
+    "reorder_level": 8,
+    "role": "requester"
+  },
+  {
+    "sku": "SKU-006",
+    "name": "Sample A",
+    "quantity": 7,
+    "reorder_level": 3,
+    "role": "agent"
+  },
+  {
+    "sku": "SKU-007",
+    "name": "Sample B",
+    "quantity": 5,
+    "reorder_level": 3,
+    "role": "requester"
+  },
+  {
+    "sku": "SKU-008",
+    "name": "Sample A",
+    "quantity": 4,
+    "reorder_level": 8,
+    "role": "owner"
+  }
+]

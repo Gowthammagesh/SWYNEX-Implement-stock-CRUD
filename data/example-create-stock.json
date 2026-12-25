@@ -1,0 +1,7 @@
+{
+  "sku": "SKU-NEW",
+  "name": "Synthetic Item",
+  "quantity": 12,
+  "reorder_level": 5,
+  "role": "owner"
+}

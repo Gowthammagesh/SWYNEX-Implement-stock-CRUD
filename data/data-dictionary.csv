@@ -1,0 +1,6 @@
+field,example,meaning_or_unit
+sku,SKU-001,Synthetic identifier; preserve as text
+name,Sample B,Name; fictional practice value
+quantity,9,Quantity; fictional practice value
+reorder_level,6,Reorder level; fictional practice value
+role,owner,Role; fictional practice value
