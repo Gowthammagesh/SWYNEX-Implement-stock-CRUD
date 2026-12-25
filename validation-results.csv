@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input / CRUD lifecycle,"Create, read, update and delete succeed with valid stock data.","Automated CRUD lifecycle test passed; create=201, read=200, update=200, delete=200; deleted record subsequently returns 404.",PASS,evidence/test-run.txt — test_create_read_update_delete
+T02,Missing or empty input,Empty stock collection returns HTTP 200 and []; missing required name is rejected with HTTP 422.,Automated checks passed: empty collection returned []; missing name returned 422.,PASS,evidence/test-run.txt — test_empty_list_is_valid; test_missing_required_field_rejected
+T03,Constraint violation,Negative quantity is rejected with HTTP 422 and no record is stored.,Automated test passed: POST quantity=-1 returned 422; stock list remained empty.,PASS,evidence/test-run.txt — test_negative_quantity_rejected
